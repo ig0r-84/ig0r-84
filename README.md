@@ -2,18 +2,7 @@
 
 ## **Junior Fullstack Developer** · Node.js · React · Next.js · TypeScript · Poltava, Ukraine
 
-<<<<<<< HEAD
 ## 🛠️ Tech Stack
-=======
-<p align="center">**Junior Fullstack Developer** · Node.js · React · Next.js · TypeScript · Poltava, Ukraine </p>
-
-
-
-
-
-
-## 🧰 Tech Stack
->>>>>>> bc2629a5cceb2ddbef1ca721f0389e46b0a21197
 
 **Backend**  
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
