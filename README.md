@@ -33,8 +33,61 @@
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
+## 🚀 Projects
+
+### 💻 Personal Projects
+
+- **Note Hub** • Developed a full-featured note-taking application with user authentication and CRUD functionality.
+
+  **Technologies:** React, TypeScript, React Query, Axios, React Hot Toast, REST API, Next.js
+
+  [Live Demo](https://09-auth-omega-mocha-24.vercel.app/) | [LiveCode](https://github.com/ig0r-84/09-auth)
+
+- **Web Studio** • This is a modern corporate website for a business called WebStudio, featuring a hero section, team showcase, portfolio, and service highlights.
+  **Technologies:** Html, Css, JavaScript
+
+  [Live Demo](https://ig0r-84.github.io/goit-markup-hw-06/) | [Code](https://github.com/ig0r-84/goit-markup-hw-06)
+
+### 👥 Team Projects
+
+- **YogaBloom** – A responsive web application for yoga practice, helping users easily explore classes and improve their wellness routine.
+
+  **Technologies:** Html, Css, JavaScript
+  **Role**: developer.
+
+  [Live Demo](https://mykhailo-tyshynskyi.github.io/project-Millennium_Falcon/) | [Code](https://romanklopyk.github.io/goit-team-project-js-proj-8/)
+
+- **Sweet Factory** – A modern, responsive e-commerce web application for a confectionery workshop («Солодка Майстерня») offering handcrafted desserts, pastries, and custom cakes.
+
+  **Technologies:** Html, Css, JavaScript
+  **Role**: scrum master, developer.
+
+  [Live Demo](https://mykhailo-tyshynskyi.github.io/project-Millennium_Falcon/) | [Code](https://github.com/mykhailo-tyshynskyi/project-Millennium_Falcon)
+
+## 🎓 Education
+
+IT School GoIT Fullstack Developer | 2025 – 2026
+
+<details>
+<summary>📚 Learning path (GoIT Fullstack program)</summary>
+
+- **Node.js**: [Notes API](https://github.com/ig0r-84/nodejs-hw): REST API with JWT sessions, password reset via email, Cloudinary uploads
+- **Next.js / React / TypeScript**: [01-ts-basics](https://github.com/ig0r-84/01-ts-basics) → [09-auth](https://github.com/ig0r-84/09-auth), including [Movie Search](https://github.com/ig0r-84/04-react-query) ([live](https://04-react-query-ig0r-84.vercel.app//))
+- **JavaScript**: - [goit-js-hw-01](https://github.com/ig0r-84/goit-js-hw-01) → [goit-js-hw-12
+  ](<[goit-js-hw-12](https://github.com/ig0r-84/goit-js-hw-12)>)
+- **Markup**: goit-markup-hw-01 … 06,[goit-markup-hw-01](https://github.com/ig0r-84/goit-markup-hw-01) → [goit-js-hw-12
+  ](<[goit-markup-hw-06](goit-markup-hw-06)>)
+
+</details>
+
+---
+
 ## 🗣️ Languages
 
 ![English](https://img.shields.io/badge/English-A2-blue?style=flat-square)
 ![Ukrainian](https://img.shields.io/badge/Ukrainian-Native-yellow?style=flat-square)
 ![Russian](https://img.shields.io/badge/Russian-Native-lightgrey?style=flat-square)
+
+## 📫 How to reach me
+
+🔗 LinkedIn · 📧 cosilnick@gmail.com 📞 +380 95 825 12 49
