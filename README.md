@@ -41,9 +41,10 @@
 
   **Technologies:** React, TypeScript, React Query, Axios, React Hot Toast, REST API, Next.js
 
-  [Live Demo](https://09-auth-omega-mocha-24.vercel.app/) | [LiveCode](https://github.com/ig0r-84/09-auth)
+  [Live Demo](https://09-auth-omega-mocha-24.vercel.app/) | [Code](https://github.com/ig0r-84/09-auth)
 
 - **Web Studio** • This is a modern corporate website for a business called WebStudio, featuring a hero section, team showcase, portfolio, and service highlights.
+
   **Technologies:** Html, Css, JavaScript
 
   [Live Demo](https://ig0r-84.github.io/goit-markup-hw-06/) | [Code](https://github.com/ig0r-84/goit-markup-hw-06)
@@ -53,6 +54,7 @@
 - **YogaBloom** – A responsive web application for yoga practice, helping users easily explore classes and improve their wellness routine.
 
   **Technologies:** Html, Css, JavaScript
+
   **Role**: developer.
 
   [Live Demo](https://mykhailo-tyshynskyi.github.io/project-Millennium_Falcon/) | [Code](https://romanklopyk.github.io/goit-team-project-js-proj-8/)
@@ -60,6 +62,7 @@
 - **Sweet Factory** – A modern, responsive e-commerce web application for a confectionery workshop («Солодка Майстерня») offering handcrafted desserts, pastries, and custom cakes.
 
   **Technologies:** Html, Css, JavaScript
+
   **Role**: scrum master, developer.
 
   [Live Demo](https://romanklopyk.github.io/goit-team-project-js-proj-8/) | [Code](https://github.com/romanklopyk/goit-team-project-js-proj-8)
