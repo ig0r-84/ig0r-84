@@ -1,7 +1,7 @@
 <h1 align="center">👋 Hi, I'm Ihor Kolodiazhnyi</h1>
 
 
-**Junior Fullstack Developer** · Node.js · React · Next.js · TypeScript · Kyiv, Ukraine
+<p align="center">**Junior Fullstack Developer** · Node.js · React · Next.js · TypeScript · Poltava, Ukraine </p>
 ## 🧰 Tech Stack
 
 **Backend**  
@@ -27,6 +27,8 @@
 
 **Tools**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)
+![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat&logo=visual-studio-code)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
