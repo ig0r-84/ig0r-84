@@ -62,7 +62,7 @@
   **Technologies:** Html, Css, JavaScript
   **Role**: scrum master, developer.
 
-  [Live Demo](https://mykhailo-tyshynskyi.github.io/project-Millennium_Falcon/) | [Code](https://github.com/mykhailo-tyshynskyi/project-Millennium_Falcon)
+  [Live Demo](https://romanklopyk.github.io/goit-team-project-js-proj-8/) | [Code](https://github.com/romanklopyk/goit-team-project-js-proj-8)
 
 ## 🎓 Education
 
@@ -72,11 +72,9 @@ IT School GoIT Fullstack Developer | 2025 – 2026
 <summary>📚 Learning path (GoIT Fullstack program)</summary>
 
 - **Node.js**: [Notes API](https://github.com/ig0r-84/nodejs-hw): REST API with JWT sessions, password reset via email, Cloudinary uploads
-- **Next.js / React / TypeScript**: [01-ts-basics](https://github.com/ig0r-84/01-ts-basics) → [09-auth](https://github.com/ig0r-84/09-auth), including [Movie Search](https://github.com/ig0r-84/04-react-query) ([live](https://04-react-query-ig0r-84.vercel.app//))
-- **JavaScript**: - [goit-js-hw-01](https://github.com/ig0r-84/goit-js-hw-01) → [goit-js-hw-12
-  ](<[goit-js-hw-12](https://github.com/ig0r-84/goit-js-hw-12)>)
-- **Markup**: goit-markup-hw-01 … 06,[goit-markup-hw-01](https://github.com/ig0r-84/goit-markup-hw-01) → [goit-js-hw-12
-  ](<[goit-markup-hw-06](goit-markup-hw-06)>)
+- **Next.js / React / TypeScript**: [01-ts-basics](https://github.com/ig0r-84/01-ts-basics) → [09-auth](https://github.com/ig0r-84/09-auth), including [Movie Search](https://github.com/ig0r-84/04-react-query) ([live](https://04-react-query-ig0r-84.vercel.app/))
+- **JavaScript**: - [goit-js-hw-01](https://github.com/ig0r-84/goit-js-hw-01) → [goit-js-hw-12 ](https://github.com/ig0r-84/goit-js-hw-12)
+- **Markup**: [goit-markup-hw-01](https://github.com/ig0r-84/goit-markup-hw-01) → [goit-js-hw-06](https://github.com/ig0r-84/goit-markup-hw-06)
 
 </details>
 
@@ -90,4 +88,4 @@ IT School GoIT Fullstack Developer | 2025 – 2026
 
 ## 📫 How to reach me
 
-🔗 LinkedIn · 📧 cosilnick@gmail.com 📞 +380 95 825 12 49
+🔗 [LinkedIn](https://www.linkedin.com/in/ihor-kolodiazhny/) · 📧 cosilnick@gmail.com · 📞 [+380 95 825 12 49](tel:+380958251249)
