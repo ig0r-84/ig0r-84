@@ -2,6 +2,12 @@
 
 
 <p align="center">**Junior Fullstack Developer** · Node.js · React · Next.js · TypeScript · Poltava, Ukraine </p>
+
+
+
+
+
+
 ## 🧰 Tech Stack
 
 **Backend**  
