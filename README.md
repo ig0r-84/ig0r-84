@@ -1,4 +1,6 @@
-# 👋 Hi, I'm Ihor Kolodiazhnyi
+<H1 align ="center">
+ 👋 Hi, I'm Ihor Kolodiazhnyi
+</H1>
 
 ## **Junior Fullstack Developer** · Node.js · React · Next.js · TypeScript · Poltava, Ukraine
 
