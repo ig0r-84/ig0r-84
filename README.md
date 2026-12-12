@@ -57,7 +57,7 @@
 
   **Role**: developer.
 
-  [Live Demo](https://mykhailo-tyshynskyi.github.io/project-Millennium_Falcon/) | [Code](https://romanklopyk.github.io/goit-team-project-js-proj-8/)
+  [Live Demo](https://mykhailo-tyshynskyi.github.io/project-Millennium_Falcon/) | [Code](https://github.com/mykhailo-tyshynskyi/project-Millennium_Falcon)
 
 - **Sweet Factory** – A modern, responsive e-commerce web application for a confectionery workshop («Солодка Майстерня») offering handcrafted desserts, pastries, and custom cakes.
 
@@ -77,7 +77,7 @@ IT School GoIT Fullstack Developer | 2025 – 2026
 - **Node.js**: [Notes API](https://github.com/ig0r-84/nodejs-hw): REST API with JWT sessions, password reset via email, Cloudinary uploads
 - **Next.js / React / TypeScript**: [01-ts-basics](https://github.com/ig0r-84/01-ts-basics) → [09-auth](https://github.com/ig0r-84/09-auth), including [Movie Search](https://github.com/ig0r-84/04-react-query) ([live](https://04-react-query-ig0r-84.vercel.app/))
 - **JavaScript**: - [goit-js-hw-01](https://github.com/ig0r-84/goit-js-hw-01) → [goit-js-hw-12 ](https://github.com/ig0r-84/goit-js-hw-12)
-- **Markup**: [goit-markup-hw-01](https://github.com/ig0r-84/goit-markup-hw-01) → [goit-js-hw-06](https://github.com/ig0r-84/goit-markup-hw-06)
+- **Markup**: [goit-markup-hw-01 … 06](https://github.com/ig0r-84?tab=repositories&q=goit-markup-hw)
 
 </details>
 
